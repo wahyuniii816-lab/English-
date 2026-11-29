@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff3f8">
+  <meta name="description" content="SpeakRight AI — practice English pronunciation and speaking with confidence.">
+  <title>SpeakRight AI</title>
+      <style>
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');
+:root{--pink:#ee83ae;--pink-dark:#d95f94;--pale:#fff3f8;--ink:#403747;--muted:#887e8b;--line:#f1e5ec;--lilac:#f1edff;--shadow:0 12px 35px rgba(133,87,112,.09)}
+*{box-sizing:border-box}body{margin:0;background:#fffafd;color:var(--ink);font-family:Nunito,system-ui,sans-serif;padding-bottom:95px}.topbar{height:68px;padding:0 max(22px,calc((100% - 900px)/2));display:flex;align-items:center;justify-content:space-between;background:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid #f7edf2}.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-size:18px;font-weight:900;text-decoration:none}.brand b{color:var(--pink-dark)}.brand-icon{display:grid;place-items:center;width:34px;height:34px;border-radius:12px;background:var(--pink);color:#fff}.level-pill,.tag{font-size:10px;letter-spacing:.08em;font-weight:900;color:var(--pink-dark);background:var(--pale);padding:7px 11px;border-radius:30px}main{max-width:900px;margin:0 auto;padding:28px 22px}.page{display:none;animation:appear .25s ease}.page.active{display:block}@keyframes appear{from{opacity:.5;transform:translateY(5px)}to{opacity:1;transform:none}}.eyebrow{font-size:10px;letter-spacing:.16em;font-weight:900;color:var(--pink-dark);margin:0 0 9px}.hero{background:linear-gradient(115deg,#fff0f6,#f7f2ff);border-radius:27px;padding:34px;display:flex;align-items:center;justify-content:space-between;min-height:270px;overflow:hidden}.hero h1{font-size:clamp(30px,5vw,44px);line-height:1.12;margin:8px 0 12px;font-weight:900;letter-spacing:-1px}.hero h1 span{color:var(--pink-dark)}.muted{color:var(--muted);line-height:1.6}.hero-copy{max-width:480px}.hero-copy .muted{max-width:390px}.primary,.secondary{border:0;border-radius:13px;padding:12px 18px;font:800 13px Nunito;cursor:pointer;transition:.2s}.primary{background:var(--pink);color:white;box-shadow:0 7px 16px #ee83ae45}.primary:hover{background:var(--pink-dark);transform:translateY(-1px)}.secondary{background:#f6f0f5;color:#685c68}.hero-art{width:180px;height:180px;position:relative;flex-shrink:0;display:grid;place-items:center}.face{width:115px;height:115px;border-radius:38px;background:#f6b6ce;display:grid;place-items:center;font-size:70px;color:white;transform:rotate(-8deg);box-shadow:0 14px 30px #d98cae55}.bubble{position:absolute;background:white;padding:8px 13px;border-radius:15px;font-weight:900;color:var(--pink-dark);box-shadow:var(--shadow);z-index:1}.bubble-one{top:8px;right:0;transform:rotate(8deg)}.bubble-two{bottom:10px;left:0;background:#eee9ff;color:#8978c9}.sparkle{position:absolute;right:8px;bottom:0;color:#e5a7c3;font-size:30px}.section-heading{margin:30px 0 15px}.section-heading h2{font-size:20px;margin:0}.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.feature-card{position:relative;text-align:left;border:1px solid var(--line);background:white;border-radius:18px;padding:17px 14px;min-height:145px;color:var(--ink);font-family:inherit;cursor:pointer;box-shadow:0 4px 14px #8b64740a}.feature-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.feature-icon{display:grid;place-items:center;width:39px;height:39px;border-radius:13px;font-size:19px;margin-bottom:13px}.pink{background:#fff0f6}.lilac{background:#f1edff}.peach{background:#fff2e9}.mint{background:#eaf8f3}.feature-card b,.feature-card small{display:block}.feature-card b{font-size:14px}.feature-card small{color:var(--muted);font-size:11px;margin-top:3px}.card-arrow{position:absolute;right:14px;top:15px;color:#c9b8c2}.tip-card{display:flex;gap:13px;align-items:flex-start;padding:17px;background:#fff7ed;border:1px solid #f8ecdc;border-radius:17px;margin-top:20px}.tip-card>span{font-size:23px}.tip-card b{font-size:13px}.tip-card p{margin:3px 0 0;color:#82766c;font-size:12px;line-height:1.5}.page-title{font-size:31px;letter-spacing:-.7px;margin:0}.page> .muted{margin-top:5px}.practice-card,.chat-card,.progress-card{background:white;border:1px solid var(--line);border-radius:23px;padding:24px;margin-top:23px;box-shadow:var(--shadow)}.word-top,.progress-title{display:flex;justify-content:space-between;align-items:center}.small{font-size:11px}.practice-word{text-align:center;font-size:48px;margin:22px 0 0;letter-spacing:-1px}.phonetic{text-align:center;color:var(--pink-dark);font-size:19px;font-weight:800;margin:0}.practice-card>.muted{text-align:center;font-size:13px}.listen-btn{display:block;margin:19px auto;border:1px solid #f2cddd;background:#fff7fa;color:var(--pink-dark);padding:11px 18px;border-radius:30px;font:800 13px Nunito;cursor:pointer}.practice-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.feedback{text-align:center;background:#faf7fa;border-radius:12px;padding:11px;color:#827786;font-size:12px;margin:17px 0 0}.note{background:#f8f5ff;border-radius:13px;padding:13px 15px;color:#766c89;font-size:12px;line-height:1.6;margin-top:17px}.topic-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}.topic{border:1px solid var(--line);background:white;border-radius:30px;padding:9px 13px;font:800 12px Nunito;color:#756a78;cursor:pointer}.topic.active{background:#fff0f6;color:var(--pink-dark);border-color:#f3cadd}.chat-label{font-size:10px;letter-spacing:.14em;color:var(--pink-dark);font-weight:900;margin-bottom:15px}.message{padding:14px 16px;border-radius:16px;line-height:1.5;font-size:14px;max-width:90%;margin-bottom:20px}.bot{background:#f6f1ff;border-bottom-left-radius:4px}.user{background:#fff0f6;border-bottom-right-radius:4px;margin-left:auto}.input-label{font-size:12px;font-weight:900;display:block;margin-bottom:7px}textarea{width:100%;resize:vertical;border:1px solid var(--line);border-radius:13px;padding:13px;font:13px Nunito;color:var(--ink);outline:none}textarea:focus{border-color:#e9a4c1;box-shadow:0 0 0 3px #fff0f6}.chat-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:11px}.challenge-card{display:flex;gap:17px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:19px;margin-top:15px;box-shadow:0 4px 14px #8b64740a}.challenge-icon{width:54px;height:54px;border-radius:17px;background:#fff0f6;display:grid;place-items:center;font-size:25px;flex-shrink:0}.challenge-body h3{margin:9px 0 2px;font-size:17px}.challenge-body p{margin:0 0 8px;font-size:12px;color:var(--muted)}.lavender-tag{background:#f2efff;color:#8a79c5}.text-btn{border:0;background:none;padding:0;color:var(--pink-dark);font:900 12px Nunito;cursor:pointer}.stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:23px}.stat-card{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;display:grid;gap:5px}.stat-card span{font-size:21px}.stat-card strong{font-size:30px}.stat-card small{color:var(--muted)}.progress-card{margin-top:15px}.progress-title{font-size:13px}.progress-title span{color:var(--pink-dark);font-weight:900}.progress-track{height:10px;background:#f5edf2;border-radius:20px;overflow:hidden;margin:13px 0 8px}.progress-track div{height:100%;width:0;background:linear-gradient(90deg,#ef8eb5,#c5a8ed);border-radius:20px;transition:width .3s}.reset{margin-top:16px}.bottom-nav{position:fixed;bottom:0;left:0;right:0;z-index:8;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:center;padding:9px 6px max(9px,env(safe-area-inset-bottom));gap:clamp(4px,3vw,25px)}.nav-item{border:0;background:none;color:#a69aa5;font:700 10px Nunito;display:flex;flex-direction:column;align-items:center;gap:2px;min-width:55px;cursor:pointer}.nav-item span{font-size:21px;line-height:24px}.nav-item.active{color:var(--pink-dark)}@media(max-width:650px){main{padding:20px 16px}.hero{padding:24px 20px;min-height:235px}.hero-art{width:112px;height:140px}.face{width:83px;height:83px;border-radius:28px;font-size:52px}.bubble-one{font-size:11px;right:-3px}.bubble-two{font-size:12px;left:-3px}.hero h1{font-size:30px}.hero-copy .muted{font-size:12px}.feature-grid{grid-template-columns:repeat(2,1fr)}.feature-card{min-height:130px}.bottom-nav{gap:0;justify-content:space-around}.nav-item{min-width:0;flex:1;font-size:9px}.nav-item span{font-size:20px}.page-title{font-size:27px}}@media(max-width:380px){.level-pill{font-size:8px}.hero-art{display:none}.practice-actions{flex-direction:column}.practice-actions button{width:100%}}
+
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="SpeakRight AI home"><span class="brand-icon">S</span><span>SpeakRight <b>AI</b></span></a>
+    <span class="level-pill">Beginner · Intermediate</span>
+  </header>
+
+  <main>
+    <section id="home" class="page active">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">YOUR ENGLISH PRACTICE SPACE</p>
+          <h1>Speak clearly,<br><span>speak confidently.</span></h1>
+          <p class="muted">A little practice every day can make a big difference. Let's start!</p>
+          <button class="primary" data-go="practice">Start practicing <span>→</span></button>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="bubble bubble-one">Hello!</div><div class="bubble bubble-two">/ə/</div><div class="face">☺</div><span class="sparkle">✦</span></div>
+      </div>
+      <div class="section-heading"><div><p class="eyebrow">YOUR LEARNING SPACE</p><h2>What would you like to practice?</h2></div></div>
+      <div class="feature-grid">
+        <button class="feature-card" data-go="practice"><span class="feature-icon pink">🎧</span><b>Pronunciation</b><small>Practice English sounds</small><span class="card-arrow">↗</span></button>
+        <button class="feature-card" data-go="speaking"><span class="feature-icon lilac">💬</span><b>Speaking</b><small>Try everyday conversations</small><span class="card-arrow">↗</span></button>
+        <button class="feature-card" data-go="challenges"><span class="feature-icon peach">⭐</span><b>Daily challenge</b><small>Build a learning habit</small><span class="card-arrow">↗</span></button>
+        <button class="feature-card" data-go="progress"><span class="feature-icon mint">📈</span><b>My progress</b><small>See your practice activity</small><span class="card-arrow">↗</span></button>
+      </div>
+      <div class="tip-card"><span>💡</span><div><b>Today's little reminder</b><p>Don't worry about having a perfect accent. Focus on being clear and understood.</p></div></div>
+    </section>
+
+    <section id="practice" class="page">
+      <p class="eyebrow">PRONUNCIATION STUDIO</p><h1 class="page-title">Train your sounds 🎧</h1>
+      <p class="muted">Listen to the word, then say it aloud. Take your time!</p>
+      <div class="practice-card">
+        <div class="word-top"><span class="tag">MINIMAL PAIRS</span><span id="word-count" class="muted small">Word 1 of 4</span></div>
+        <h2 id="word" class="practice-word">ship</h2>
+        <p id="phonetic" class="phonetic">/ʃɪp/</p>
+        <p id="word-hint" class="muted">A large boat that carries people or goods.</p>
+        <button id="listen-word" class="listen-btn">🔊 Listen to pronunciation</button>
+        <div class="practice-actions"><button id="record-word" class="primary">🎙️ Say the word</button><button id="next-word" class="secondary">Next word →</button></div>
+        <p id="speech-result" class="feedback" aria-live="polite">Your speaking result will appear here.</p>
+      </div>
+      <div class="note"><b>Remember:</b> This starter version can listen for the word on supported browsers. It does not yet provide detailed AI pronunciation scoring.</div>
+    </section>
+
+    <section id="speaking" class="page">
+      <p class="eyebrow">SPEAKING PARTNER</p><h1 class="page-title">Let's have a chat 💬</h1>
+      <p class="muted">Choose a topic and practice answering in English.</p>
+      <div class="topic-row">
+        <button class="topic active" data-topic="introduce">👋 Introductions</button>
+        <button class="topic" data-topic="hobbies">🎨 Hobbies</button>
+        <button class="topic" data-topic="food">🍓 Food</button>
+      </div>
+      <div class="chat-card">
+        <div class="chat-label">SPEAKRIGHT PRACTICE</div>
+        <div class="message bot" id="prompt">Hi! What's your name, and where are you from?</div>
+        <label for="answer" class="input-label">Your answer</label>
+        <textarea id="answer" rows="4" placeholder="Type your answer here, or use the microphone..."></textarea>
+        <div class="chat-actions"><button id="record-answer" class="secondary">🎙️ Use microphone</button><button id="send-answer" class="primary">Send answer</button></div>
+        <div id="reply-area" aria-live="polite"></div>
+      </div>
+      <p class="note">This is guided practice, not a live AI conversation yet. Your typed or spoken answer stays in this page.</p>
+    </section>
+
+    <section id="challenges" class="page">
+      <p class="eyebrow">SMALL STEPS, BIG PROGRESS</p><h1 class="page-title">Daily challenges ⭐</h1>
+      <p class="muted">Complete a small activity to keep your practice going.</p>
+      <div class="challenge-card"><div class="challenge-icon">🎧</div><div class="challenge-body"><span class="tag">2 MINUTES</span><h3>Listen and repeat</h3><p>Practice saying three English words clearly.</p><button class="text-btn" data-go="practice">Start challenge →</button></div></div>
+      <div class="challenge-card"><div class="challenge-icon">💬</div><div class="challenge-body"><span class="tag lavender-tag">3 MINUTES</span><h3>Introduce yourself</h3><p>Write or say three sentences about yourself.</p><button class="text-btn" data-go="speaking">Start challenge →</button></div></div>
+      <div class="tip-card"><span>🌷</span><div><b>You're doing great!</b><p>Progress comes from regular practice, not perfection.</p></div></div>
+    </section>
+
+    <section id="progress" class="page">
+      <p class="eyebrow">YOUR JOURNEY</p><h1 class="page-title">My progress 📈</h1>
+      <p class="muted">Every practice session counts.</p>
+      <div class="stats-grid"><div class="stat-card"><span>🎯</span><strong id="practice-total">0</strong><small>Practice attempts</small></div><div class="stat-card"><span>💬</span><strong id="speaking-total">0</strong><small>Speaking answers</small></div></div>
+      <div class="progress-card"><div class="progress-title"><b>Getting started</b><span id="progress-percent">0%</span></div><div class="progress-track"><div id="progress-fill"></div></div><p class="muted small">Complete 5 practice activities to reach your first milestone.</p></div>
+      <button id="reset-progress" class="secondary reset">Reset demo progress</button>
+      <p class="note">Progress is saved only while this page remains open in this starter version. Permanent progress storage will be added in a later step.</p>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Main navigation">
+    <button class="nav-item active" data-page="home"><span>⌂</span>Home</button>
+    <button class="nav-item" data-page="practice"><span>◉</span>Practice</button>
+    <button class="nav-item" data-page="speaking"><span>▤</span>Speaking</button>
+    <button class="nav-item" data-page="challenges"><span>☆</span>Challenges</button>
+    <button class="nav-item" data-page="progress"><span>▥</span>Progress</button>
+  </nav>
+  <script>
+// SpeakRight AI - app.js
+(function () {
+  'use strict';
+
+  // ---------- Navigasi ----------
+  var pages = document.querySelectorAll('.page');
+  var navItems = document.querySelectorAll('.nav-item');
+
+  function go(id) {
+    pages.forEach(function (p) { p.classList.toggle('active', p.id === id); });
+    navItems.forEach(function (n) { n.classList.toggle('active', n.dataset.page === id); });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  navItems.forEach(function (n) { n.addEventListener('click', function () { go(n.dataset.page); }); });
+  document.querySelectorAll('[data-go]').forEach(function (b) {
+    b.addEventListener('click', function () { go(b.dataset.go); });
+  });
+
+  // ---------- Suara (Text-to-Speech) ----------
+  var voices = [];
+  function loadVoices() {
+    if ('speechSynthesis' in window) voices = window.speechSynthesis.getVoices();
+  }
+  loadVoices();
+  if ('speechSynthesis' in window) window.speechSynthesis.onvoiceschanged = loadVoices;
+
+  function speak(text, rate) {
+    if (!('speechSynthesis' in window)) {
+      alert('Browser ini belum mendukung suara. Coba pakai Chrome.');
+      return;
+    }
+    window.speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(text);
+    u.lang = 'en-US';
+    u.rate = rate || 0.85;
+    var en = voices.filter(function (v) { return v.lang && v.lang.toLowerCase().indexOf('en') === 0; });
+    var pick = en.filter(function (v) { return v.lang === 'en-US'; })[0] || en[0];
+    if (pick) u.voice = pick;
+    window.speechSynthesis.speak(u);
+  }
+
+  // ---------- Pengenalan suara (opsional) ----------
+  var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+  function listen(onResult, onError, onEnd) {
+    if (!SR) {
+      onError('Pengenalan suara belum didukung di browser ini. Coba Chrome di Android.');
+      return;
+    }
+    var rec = new SR();
+    rec.lang = 'en-US';
+    rec.interimResults = false;
+    rec.maxAlternatives = 3;
+    rec.onresult = function (e) {
+      var alts = [];
+      for (var i = 0; i < e.results[0].length; i++) alts.push(e.results[0][i].transcript);
+      onResult(alts);
+    };
+    rec.onerror = function (e) {
+      if (e.error === 'not-allowed' || e.error === 'service-not-allowed') {
+        onError('Izin mikrofon ditolak. Aktifkan izin mikrofon untuk situs ini.');
+      } else if (e.error === 'no-speech') {
+        onError('Suaramu tidak terdengar. Coba lagi ya.');
+      } else {
+        onError('Gagal mendengarkan (' + e.error + '). Pastikan internet aktif.');
+      }
+    };
+    rec.onend = onEnd;
+    try { rec.start(); } catch (err) { onError('Mikrofon sedang dipakai. Coba lagi.'); }
+  }
+
+  // ---------- Progress ----------
+  var stats = { practice: 0, speaking: 0 };
+  try {
+    var saved = JSON.parse(localStorage.getItem('speakright-stats') || 'null');
+    if (saved) stats = saved;
+  } catch (e) {}
+
+  function renderStats() {
+    document.getElementById('practice-total').textContent = stats.practice;
+    document.getElementById('speaking-total').textContent = stats.speaking;
+    var pct = Math.min(100, Math.round(((stats.practice + stats.speaking) / 5) * 100));
+    document.getElementById('progress-percent').textContent = pct + '%';
+    document.getElementById('progress-fill').style.width = pct + '%';
+    try { localStorage.setItem('speakright-stats', JSON.stringify(stats)); } catch (e) {}
+  }
+  renderStats();
+
+  document.getElementById('reset-progress').addEventListener('click', function () {
+    stats = { practice: 0, speaking: 0 };
+    renderStats();
+  });
+
+  // ---------- Pronunciation ----------
+  var words = [
+    { w: 'ship', p: '/ʃɪp/', h: 'A large boat that carries people or goods.' },
+    { w: 'sheep', p: '/ʃiːp/', h: 'A farm animal with thick wool.' },
+    { w: 'bit', p: '/bɪt/', h: 'A small piece or amount of something.' },
+    { w: 'beat', p: '/biːt/', h: 'To hit again and again, or the rhythm in music.' }
+  ];
+  var wi = 0;
+  var wordEl = document.getElementById('word');
+  var result = document.getElementById('speech-result');
+
+  function showWord() {
+    var x = words[wi];
+    wordEl.textContent = x.w;
+    document.getElementById('phonetic').textContent = x.p;
+    document.getElementById('word-hint').textContent = x.h;
+    document.getElementById('word-count').textContent = 'Word ' + (wi + 1) + ' of ' + words.length;
+    result.textContent = 'Your speaking result will appear here.';
+  }
+
+  document.getElementById('listen-word').addEventListener('click', function () {
+    speak(words[wi].w, 0.7);
+  });
+
+  document.getElementById('next-word').addEventListener('click', function () {
+    wi = (wi + 1) % words.length;
+    showWord();
+  });
+
+  var recWord = document.getElementById('record-word');
+  recWord.addEventListener('click', function () {
+    recWord.disabled = true;
+    result.textContent = '🎙️ Listening... say the word now.';
+    listen(function (alts) {
+      var target = words[wi].w;
+      var clean = alts.map(function (a) { return a.toLowerCase().replace(/[^a-z ]/g, '').trim(); });
+      stats.practice++;
+      renderStats();
+      if (clean.indexOf(target) !== -1) {
+        result.textContent = '✅ Great! I heard "' + target + '". Nice job!';
+      } else {
+        result.textContent = 'I heard "' + alts[0] + '". Try again, listen to the word first. 💪';
+      }
+    }, function (msg) {
+      result.textContent = msg;
+    }, function () {
+      recWord.disabled = false;
+    });
+  });
+
+  // ---------- Speaking ----------
+  var topics = {
+    introduce: {
+      q: "Hi! What's your name, and where are you from?",
+      r: 'Nice to meet you! Try adding one more sentence, for example: "I am studying English at university."'
+    },
+    hobbies: {
+      q: 'What do you like to do in your free time?',
+      r: 'Sounds fun! Try explaining why you like it: "I like it because it makes me relax."'
+    },
+    food: {
+      q: "What's your favorite food, and why do you like it?",
+      r: 'Yummy! Try describing the taste: "It is sweet, spicy, and delicious."'
+    }
+  };
+  var topic = 'introduce';
+  var promptEl = document.getElementById('prompt');
+  var answer = document.getElementById('answer');
+  var replyArea = document.getElementById('reply-area');
+
+  document.querySelectorAll('.topic').forEach(function (b) {
+    b.addEventListener('click', function () {
+      topic = b.dataset.topic;
+      document.querySelectorAll('.topic').forEach(function (t) { t.classList.toggle('active', t === b); });
+      promptEl.textContent = topics[topic].q;
+      replyArea.innerHTML = '';
+      answer.value = '';
+      speak(topics[topic].q, 0.9);
+    });
+  });
+
+  promptEl.style.cursor = 'pointer';
+  promptEl.title = 'Tap to hear';
+  promptEl.addEventListener('click', function () { speak(promptEl.textContent, 0.9); });
+
+  var recAns = document.getElementById('record-answer');
+  recAns.addEventListener('click', function () {
+    recAns.disabled = true;
+    recAns.textContent = '🎙️ Listening...';
+    listen(function (alts) {
+      answer.value = (answer.value ? answer.value + ' ' : '') + alts[0];
+    }, function (msg) {
+      replyArea.innerHTML = '';
+      var d = document.createElement('div');
+      d.className = 'message bot';
+      d.textContent = msg;
+      replyArea.appendChild(d);
+    }, function () {
+      recAns.disabled = false;
+      recAns.textContent = '🎙️ Use microphone';
+    });
+  });
+
+  document.getElementById('send-answer').addEventListener('click', function () {
+    var text = answer.value.trim();
+    if (!text) { answer.focus(); return; }
+    stats.speaking++;
+    renderStats();
+    replyArea.innerHTML = '';
+    var u = document.createElement('div');
+    u.className = 'message user';
+    u.textContent = text;
+    var b = document.createElement('div');
+    b.className = 'message bot';
+    b.textContent = topics[topic].r;
+    replyArea.appendChild(u);
+    replyArea.appendChild(b);
+    speak(topics[topic].r, 0.9);
+  });
+})();
+
+</script>
+</body>
+</html>
